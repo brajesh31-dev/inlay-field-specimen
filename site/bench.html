@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Bench — Inlay Field Specimen</title>
+<meta name="description" content="Interactive integer-grid symbolic color region composition editor."><link rel="canonical" href="https://brajesh31-dev.github.io/inlay-field-specimen/bench.html">
+<link rel="stylesheet" href="./style.css"><link rel="icon" href="./art/seal.svg"></head><body>
+<a class="skip" href="#main">Skip to content</a><header><a class="brand" href="./">INLAY / FIELD</a>
+<nav aria-label="Main"><a href="./work.html">Specimens</a><a href="./bench.html">Bench</a><a href="./notes.html">Notes</a></nav><span>FICTIONAL GRAPHIC STUDIES</span></header><main id="main"><section class="intro"><p class="eyebrow">LIVE COMPOSITION / 12×8 SYMBOLIC FIELD</p><h1>Make a division<span>.</span></h1><p>Split a selected region, see its actual area and neighbors, then recombine sibling regions. Work on a draft, apply it to the plate, or restore an earlier composition.</p></section>
+<div class="bench"><section class="plate"><p class="eyebrow">APPLIED / DRAFT PLATES</p><div class="plots">
+<figure><figcaption>Applied specimen</figcaption><svg id="graph" viewBox="0 0 360 240" role="img" aria-label="Applied partition"></svg></figure>
+<figure><figcaption>Draft specimen / selected outline</figcaption><svg id="draft-graph" viewBox="0 0 360 240" role="img" aria-label="Draft partition"></svg></figure></div>
+<p id="applied-receipt" class="receipt"></p><p id="draft-receipt" class="receipt"></p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable selected region list">
+<table><caption>Draft regions, exact area and neighboring boundaries</caption><thead><tr><th scope="col">Region</th><th scope="col">Origin / size</th><th scope="col">Area</th><th scope="col">Neighbors</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<aside><p class="eyebrow">EDIT / DRAFT</p><label for="region">Selected region</label><select id="region"></select>
+<label for="axis">Split direction</label><select id="axis"><option value="x">Vertical seam</option><option value="y">Horizontal seam</option></select>
+<label for="offset">Offset from selected region edge</label><input id="offset" type="number" min="1" max="11" step="1" value="3">
+<p id="selected"></p><div class="actions"><button id="split">Split</button><button id="merge">Merge siblings</button></div>
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status"></p><p>History: <span id="history">0</span></p>
+<p>Maximum 16 leaves. Width and height remain positive integer units. A merge only combines unsplit siblings; touching regions are not automatically mergeable. Offset measured from chosen region's top or left.</p></aside></div>
+</main><script type="module" src="./app.mjs"></script><footer><a href="./">INLAY / FIELD</a><a href="./notes.html">Process and privacy</a><span>FICTIONAL / ORIGINAL ARTWORK</span></footer></body></html>
