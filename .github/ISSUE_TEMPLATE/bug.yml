@@ -1,0 +1,16 @@
+name: Composition or layout discrepancy
+description: Report reproducible symbolic partition behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: operations
+    attributes:
+      label: Selected region, split or merge sequence, draft or applied state
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Expected and observed geometry, browser and viewport
+    validations:
+      required: true
