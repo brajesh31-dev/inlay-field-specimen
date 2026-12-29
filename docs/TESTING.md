@@ -1,0 +1,3 @@
+# Verification
+
+Node24 npm test all possible first split offsets on both axes, every legal second split, deeper deterministic variants, independent 96-unit-cell coverage and adjacency lengths, invalid offset, sibling merge inverse and snapshot cap. Hosted browser checks actual home navigation, live SVG positions, exact area/adjacency receipts, nested splitting, sibling-only merge, native keyboard and touch, applied isolation, undo/reset, strict page overflow/local scrolling, four canonical pages/custom404/no errors, four widths×two motion settings. CodeQL full JS/TS and Actions extraction. Actual hosted results pending.
