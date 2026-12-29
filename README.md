@@ -35,8 +35,29 @@ The official public [Kerning Framer listing](https://www.framer.com/marketplace/
 
 ## Run and verify
 
-Serve the static site directory over HTTP, no runtime dependencies. Node24 npm test enumerates every possible first split and every legal second split and checks independent unit-cell coverage and adjacency, deeper deterministic sequences, exact sibling merge inverse, invalid bound handling and snapshots. Hosted browser fixture checks actual navigation from home, real SVG rectangles, draft isolation, nested split and sibling-only merge, keyboard/touch, history, invalid offset, strict mobile overflow/local table and all four canonical pages plus custom404/errors at four widths × two motion settings. These remain intended gates until actual hosted evidence.
+Serve the static site directory over HTTP, no runtime dependencies. Node24 npm test enumerates every possible first split and every legal second split and checks independent unit-cell coverage and adjacency, deeper deterministic sequences, exact sibling merge inverse, invalid bound handling and snapshots. Hosted browser fixture checks actual navigation from home, real SVG rectangles, draft isolation, nested split and sibling-only merge, keyboard/touch, history, invalid offset, strict mobile overflow/local table and all four canonical pages plus custom404/errors at four widths × two motion settings. See the completed launch evidence below.
 
 No private information, analytics, account, contact forms, upload, persistence, real maps or measurements. Public source availability does not grant a distribution license.
 
 [Model](docs/MODEL.md) · [Design](docs/DESIGN.md) · [Testing](docs/TESTING.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Security](SECURITY.md) · [Contribution](CONTRIBUTING.md) · [Notice](NOTICE.md)
+
+## Verified launch, 2026-12-29 UTC
+
+**[Live original portfolio](https://brajesh31-dev.github.io/inlay-field-specimen/) · [Interactive partition bench](https://brajesh31-dev.github.io/inlay-field-specimen/bench.html)**
+
+Initial complete source commit `77d87b82dda4b134cdb07d5585b8c434abe47175` contained exactly 33 original files, 43,572 bytes. Every frozen path, Git file mode, size and blob hash was compared against the actual repository tree.
+
+| Evidence | Completed result |
+| --- | --- |
+| [Pages workflow](https://github.com/brajesh31-dev/inlay-field-specimen/actions/runs/52572233281) | Three Node model tests passed; eight hosted Chromium width/motion journeys and verified deployment succeeded. |
+| [CodeQL workflow](https://github.com/brajesh31-dev/inlay-field-specimen/actions/runs/52572233432) | JS/TS and Actions analyses passed and uploaded their results. |
+| Source independent oracle | 114,964 model assertions, including all legal first and second splits and deeper operations. |
+| Additional oracle | 24,000 exact operation states, 152,233 positive shared-edge receipts, and 11,054 invalid operations correctly rejected without changing state. |
+| Deployed editor | Native split directions, real draft/applied SVG geometry, sibling-only merge guard, apply/undo, invalid offset and reset verified. |
+| Repository health | Main only; no open pull requests or issues; zero open CodeQL, Dependabot, malware and secret scanning alerts observed. |
+
+### Read a partition proof
+
+The initial composition has exactly two regions: R0 occupies 7×8 units at (0,0), R1 occupies 5×8 at (7,0). Their areas 56 and 40 total 96; the one shared boundary is length8. Splitting R0 vertically at offset3 adds a third leaf (R00). Its sibling R01 and R1 give a two-adjacency chain. The applied specimen stays at two rectangles. Splitting R00 horizontally at offset3 yields four draft rectangles and four adjacencies; the new top/left child area9 and lower child area15 account for the prior area24. Their adjacency with the larger vertical rectangle is divided into shared lengths3 and5, while the complete digital field still totals96. Attempting to merge R01 now is disallowed because its sibling is a branch, not a leaf. Selecting R000 permits a sibling merge back to R00, restoring three regions and two adjacencies. Apply transmits this valid draft only within page memory; Undo restores the earlier two-region composition and empty history. An offset beyond the selected region dimension is disabled rather than clamped into a false geometry result. Reset returns the initial selection and offset.
+
+The resulting diagrams and original gallery illustrations are deliberately symbolic. The editor does not generate material quantities, physical measurements, fabrication layouts or workshop instructions. There is no user account, server-side state, analytics, runtime dependency, package release or distribution license. [Testing details](docs/TESTING.md) records the exact coverage and its limitations.
